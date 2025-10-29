@@ -2,7 +2,8 @@ import logo from './logo.svg';
 import avatar from './avatar.svg';
 import FirstComponent from './components/FirstComponent';
 import TempleteExpression from './components/TempleplateExpression';
-import Event from './components/Event'; 
+import Challenge from './components/Challenge';
+import Event from './components/Event';
 import './App.css';
 
 function App() {
@@ -21,15 +22,18 @@ function App() {
         
        <figure> 
         <img src={logo} className="App-logo" alt="logo" />
-        <img src={avatar} className="App-avatar" alt="avatar" />
+        <img src='/Vitas.svg' className="App-avatar" alt="avatar" />
        </figure>
        
       </header>
        <main>
-        <h1>Welcome to the App</h1>
-        
+        <h1>Welcome to the Vitaminazz</h1>
+        <h2>Botão da soma:</h2>
+        <Challenge />
+
+        <h2>Cuidado, botão perigoso:</h2>
         <Event />
-          <TempleteExpression />
+        <TempleteExpression />
         <p>This is a sample React application.</p>
       </main>
      <footer>

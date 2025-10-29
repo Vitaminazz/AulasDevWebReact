@@ -1,5 +1,6 @@
 .App {
   text-align: center;
+  background-color: #eaeaea;
 }
 
 .App-logo {
@@ -8,7 +9,7 @@
 }
 
 .navClass {
-  background-color: #282c34;
+  background-color: #ca428d;
   padding: 10px;
 }
 .ulClass {

@@ -1,15 +1,19 @@
 const Challenge = () => {
     const Valores = {
-        Valor01: 30,
-        Valor02: 50
+        Valor1: 5,
+        Valor2: 50
     };
     return (
         <div>
-            <h2>Desafio do Componente Challenge</h2>
-            <p>Este é um componente de desafio simples em React.</p>
-            <p>Valor 01: {Valores.Valor01}</p>
-            <p>Valor 02: {Valores.Valor02}</p>
-            <button onClick={() => console.log(`A soma é: ${Valores.Valor01 + Valores.Valor02}`)}>Calcular Soma</button>
+            <p>Comp. para o desafio da aula</p>
+            <p>Valor 1: {Valores.Valor1}</p>
+            <p>Valor 2: {Valores.Valor2}</p>
+            <button onClick={() => {console.log(`A soma é: ${Valores.Valor1 + Valores.Valor2}`)
+            window.alert(`A soma deu ${Valores.Valor1 + Valores.Valor2}`)}}
+            >
+                Calcular Soma
+            </button>
         </div>
-    );
-}
+    )
+};
+export default Challenge;
